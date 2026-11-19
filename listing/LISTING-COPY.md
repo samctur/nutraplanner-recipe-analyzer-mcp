@@ -3,7 +3,7 @@
 One server, one listing per directory, under one name everywhere: **NutraPlanner Recipe Analyzer** (registry
 `com.nutraplanner/recipe-analyzer`). Every listing names NutraPlanner and links https://nutraplanner.com, in natural
 copy with no keyword stuffing; directories reject spammy listings. The text below is written to each directory's
-limits (counts include spaces). **1.0.1** is the server live today (four CNF tools, the NutraPlanner name and logo). **1.1.0** adds `analyze_recipe_text`; swap the marked sentence
+limits (counts include spaces). **1.0.1** (four CNF tools, the NutraPlanner name and logo) ships with app PR #732: submit nothing until it is deployed and the icon and proof URLs answer 200. **1.1.0** adds `analyze_recipe_text`; swap the marked sentence
 when it is deployed, because every directory requires the text to match what the tools do.
 
 Shared facts:
@@ -18,7 +18,7 @@ Shared facts:
 | Support page | https://nutraplanner.com/contact (for forms that want a URL) |
 | Icon | `assets/nutraplanner-tile-512.png` for upload forms that mask icons into tiles; `assets/nutraplanner-mark-512.png` (transparent) elsewhere; by URL: https://nutraplanner.com/brand/nutraplanner/mark-512.png |
 | Developer / company | NutraPlanner, https://nutraplanner.com |
-| Also link (where a form takes extra links) | CNF Explorer https://nutraplanner.com/canadian-nutrient-file · recipe analyzer https://nutraplanner.com/resources/tools/recipe-analyzer |
+| Also link (where a form takes extra links) | CNF Explorer https://nutraplanner.com/canadian-nutrient-file · recipe nutrition analyzer (web) https://nutraplanner.com/resources/tools/recipe-analyzer |
 
 **Name per directory.** None of these directories forbids a brand in the title, so every one uses the same title.
 
@@ -98,7 +98,7 @@ CONTRIBUTING.md at the time of the PR; the account that opens the PR must have s
 ## Example prompts (all directories)
 
 1. "How many calories per serving are in this recipe? It makes 4 servings: 2 cups all-purpose flour, 1 cup 2% milk,
-   2 large eggs, 2 tbsp butter." (1.1.0; on 1.0.0 Claude matches each line itself)
+   2 large eggs, 2 tbsp butter." (1.1.0; on 1.0.1 Claude matches each line itself)
 2. "How much sodium is in 100 g of cheddar cheese in the Canadian Nutrient File 2026?"
 3. "Did the protein value for canned chickpeas change between CNF 2015 and CNF 2026?"
 4. "Quelle est la teneur en fer des lentilles bouillies, selon le Fichier canadien sur les éléments nutritifs?"

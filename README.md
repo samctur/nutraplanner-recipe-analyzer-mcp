@@ -16,7 +16,7 @@ Registry it is `com.nutraplanner/recipe-analyzer`.
 
 - Setup guide: https://nutraplanner.com/canadian-nutrient-file/connector
 - The same data on the web: NutraPlanner's [Canadian Nutrient File Explorer](https://nutraplanner.com/canadian-nutrient-file)
-  and [recipe analyzer](https://nutraplanner.com/resources/tools/recipe-analyzer)
+  and [recipe nutrition analyzer (web)](https://nutraplanner.com/resources/tools/recipe-analyzer)
 - Support: hello@nutraplanner.com
 
 This repository is the **listing kit**: the metadata, manifests, logo and listing text that MCP directories need. It
@@ -51,7 +51,8 @@ All tools are read-only. Every tool carries `title`, `readOnlyHint: true`, `dest
 `analyze_recipe_text` returns **totals only**: per-serving nutrients and counts of the lines that were counted, left
 out or not matched. It does not say which food each line matched. For line-by-line control, the assistant can use
 `search_cnf_foods` with `compute_cnf_recipe`, or you can use
-[NutraPlanner's recipe analyzer](https://nutraplanner.com/resources/tools/recipe-analyzer) with a free account.
+NutraPlanner's [recipe nutrition analyzer (web)](https://nutraplanner.com/resources/tools/recipe-analyzer) with a
+free account.
 
 ## Limits
 
