@@ -63,9 +63,10 @@ Values are estimates from published reference data: not a laboratory analysis, n
 - **1.1.0** swap (1254): replace the second paragraph's first sentence with: "Paste an ingredient list and ask
   for nutrition per serving. Claude can return quick totals, or match each ingredient to a CNF food so you see exactly
   what was counted."
-- **Optional, Claude only, owner's choice** (146): "Practitioners who want saved recipes, client meal plans and
-  line-by-line matches can also connect NutraPlanner's signed-in practitioner connector." Keep it to this one neutral
-  sentence: the Directory Policy bars software that exists "primarily as an advertising or promotional vehicle".
+- **No practitioner-connector sentence** (council 2026-11-19, M2): a pointer to a product nobody can install from the
+  directory reads as promotion under the Directory Policy. The connector page describes the practitioner path instead.
+  Once the practitioner connector is itself listed, add one sentence that names that listing, for example "For saved
+  recipes and meal-plan templates, NutraPlanner's practitioner connector is listed separately."
 
 ## ChatGPT plugin (platform.openai.com → Plugins)
 
