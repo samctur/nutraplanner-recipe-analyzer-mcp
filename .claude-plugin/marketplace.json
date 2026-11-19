@@ -1,0 +1,14 @@
+{
+  "name": "nutraplanner",
+  "owner": {
+    "name": "NutraPlanner"
+  },
+  "description": "NutraPlanner's public plugins: recipe nutrition and Health Canada's Canadian Nutrient File 2026.",
+  "plugins": [
+    {
+      "name": "nutraplanner-recipe-analyzer",
+      "source": "./plugins/nutraplanner-recipe-analyzer",
+      "description": "Recipe nutrition per serving and Health Canada's Canadian Nutrient File 2026, in English and French. No sign-in."
+    }
+  ]
+}

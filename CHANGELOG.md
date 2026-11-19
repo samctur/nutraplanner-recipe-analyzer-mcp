@@ -1,0 +1,18 @@
+# Changelog
+
+Versions of the server as the directories see them (`server.json` `version`, the MCP `serverInfo.version`). Each
+directory release follows a deployed server; this repository holds no server code.
+
+## 1.1.0 (planned)
+
+- New tool `analyze_recipe_text`: a pasted ingredient list in, nutrients per serving out, with counts of the lines
+  that were counted, left out or not matched. Totals only.
+- Larger shared allowance for AI-assistant platforms that call from shared servers (Anthropic and OpenAI), with
+  per-session and per-platform daily limits.
+- Title changes to "NutraPlanner Recipe Analyzer (Canadian Nutrient File 2026)".
+
+## 1.0.0 (live since 2026-11-19)
+
+- `search_cnf_foods`, `get_cnf_food`, `compare_cnf_editions`, `compute_cnf_recipe` over Health Canada's Canadian
+  Nutrient File 2026 and 2015.
+- Streamable HTTP, stateless JSON responses, MCP protocol versions 2025-11-25 and 2025-06-18. No sign-in.

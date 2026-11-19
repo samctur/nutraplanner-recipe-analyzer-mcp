@@ -1,0 +1,10 @@
+{
+  "name": "nutraplanner-recipe-analyzer",
+  "displayName": "NutraPlanner Recipe Analyzer",
+  "version": "1.0.0",
+  "description": "Recipe nutrition per serving and Health Canada's Canadian Nutrient File 2026 foods, in English and French. Remote server, no sign-in.",
+  "author": { "name": "NutraPlanner", "url": "https://nutraplanner.com" },
+  "homepage": "https://nutraplanner.com/canadian-nutrient-file/connector",
+  "license": "MIT",
+  "keywords": ["nutrition", "recipe", "canadian-nutrient-file", "health-canada", "dietitian", "french"]
+}

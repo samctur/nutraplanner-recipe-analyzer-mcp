@@ -1,0 +1,10 @@
+{
+  "name": "nutraplanner-recipe-analyzer",
+  "version": "1.0.0",
+  "description": "Recipe nutrition per serving and Health Canada's Canadian Nutrient File 2026 foods, in English and French. No sign-in.",
+  "mcpServers": {
+    "nutraplanner-recipe-analyzer": {
+      "httpUrl": "https://nutraplanner.com/api/public/v1/cnf/mcp"
+    }
+  }
+}

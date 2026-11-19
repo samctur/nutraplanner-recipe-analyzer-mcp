@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.nutraplanner/recipe-analyzer",
+  "title": "NutraPlanner Recipe Analyzer (Canadian Nutrient File 2026)",
+  "description": "Recipe nutrition per serving plus Health Canada's Canadian Nutrient File 2026 (EN/FR). No sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://nutraplanner.com/canadian-nutrient-file/connector",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://nutraplanner.com/api/public/v1/cnf/mcp" }
+  ]
+}
