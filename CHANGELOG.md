@@ -9,7 +9,12 @@ directory release follows a deployed server; this repository holds no server cod
   that were counted, left out or not matched. Totals only.
 - Larger shared allowance for AI-assistant platforms that call from shared servers (Anthropic and OpenAI), with
   per-session and per-platform daily limits.
-- Title changes to "NutraPlanner Recipe Analyzer (Canadian Nutrient File 2026)".
+
+## 1.0.1 (2026-11-19)
+
+- The server is named for NutraPlanner: `serverInfo` name `nutraplanner-recipe-analyzer`, title "NutraPlanner Recipe
+  Analyzer", NutraPlanner's mark as `icons`, and the connector page as `websiteUrl`. Registry entry
+  `com.nutraplanner/recipe-analyzer`. Same URL and the same four tools.
 
 ## 1.0.0 (live since 2026-11-19)
 

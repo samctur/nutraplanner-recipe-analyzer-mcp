@@ -3,6 +3,7 @@ type: remote
 meta:
   category: health
   tags:
+    - nutraplanner
     - nutrition
     - recipes
     - food
@@ -10,8 +11,8 @@ meta:
     - remote
 about:
   title: NutraPlanner Recipe Analyzer
-  description: Recipe nutrition per serving and Health Canada's Canadian Nutrient File 2026 foods, in English and French. No sign-in.
-  icon: https://nutraplanner.com/apple-touch-icon.png
+  description: Recipe nutrition and food lookups from Health Canada's Canadian Nutrient File 2026, by NutraPlanner. English and French, no sign-in.
+  icon: https://nutraplanner.com/brand/nutraplanner/mark-512.png
 remote:
   transport_type: streamable-http
   url: https://nutraplanner.com/api/public/v1/cnf/mcp

@@ -1,10 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.nutraplanner/recipe-analyzer",
-  "title": "NutraPlanner Recipe Analyzer (Canadian Nutrient File 2026)",
-  "description": "Recipe nutrition per serving plus Health Canada's Canadian Nutrient File 2026 (EN/FR). No sign-in.",
-  "version": "1.0.0",
+  "title": "NutraPlanner Recipe Analyzer",
+  "description": "Recipe nutrition and food lookups from Health Canada's Canadian Nutrient File 2026, by NutraPlanner.",
+  "version": "1.0.1",
   "websiteUrl": "https://nutraplanner.com/canadian-nutrient-file/connector",
+  "icons": [
+    { "src": "https://nutraplanner.com/brand/nutraplanner/mark.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
+    { "src": "https://nutraplanner.com/brand/nutraplanner/mark-48.png", "mimeType": "image/png", "sizes": ["48x48"] },
+    { "src": "https://nutraplanner.com/brand/nutraplanner/mark-128.png", "mimeType": "image/png", "sizes": ["128x128"] },
+    { "src": "https://nutraplanner.com/brand/nutraplanner/mark-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
   "remotes": [
     { "type": "streamable-http", "url": "https://nutraplanner.com/api/public/v1/cnf/mcp" }
   ]

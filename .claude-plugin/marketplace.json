@@ -1,14 +1,15 @@
 {
   "name": "nutraplanner",
   "owner": {
-    "name": "NutraPlanner"
+    "name": "NutraPlanner",
+    "email": "hello@nutraplanner.com"
   },
-  "description": "NutraPlanner's public plugins: recipe nutrition and Health Canada's Canadian Nutrient File 2026.",
+  "description": "NutraPlanner's public plugins for Claude: recipe nutrition and Health Canada's Canadian Nutrient File 2026. https://nutraplanner.com",
   "plugins": [
     {
       "name": "nutraplanner-recipe-analyzer",
       "source": "./plugins/nutraplanner-recipe-analyzer",
-      "description": "Recipe nutrition per serving and Health Canada's Canadian Nutrient File 2026, in English and French. No sign-in."
+      "description": "NutraPlanner Recipe Analyzer: recipe nutrition and food lookups from Health Canada's Canadian Nutrient File 2026, in English and French. No sign-in."
     }
   ]
 }

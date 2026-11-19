@@ -1,6 +1,7 @@
 # NutraPlanner Recipe Analyzer plugin
 
-This plugin connects Claude to the NutraPlanner Recipe Analyzer, a free remote MCP server at
+This plugin connects Claude to the NutraPlanner Recipe Analyzer, a free remote MCP server from
+[NutraPlanner](https://nutraplanner.com) at
 `https://nutraplanner.com/api/public/v1/cnf/mcp`. The server works out a recipe's nutrition per serving and looks up
 foods in Health Canada's Canadian Nutrient File (CNF) 2026, in English and French. It needs no account, no key and no
 sign-in.
@@ -34,6 +35,10 @@ limits. Privacy policy: https://nutraplanner.com/policies/privacy
 Nutrient values are from the Canadian Nutrient File, Health Canada. Contains information licensed under the Open
 Government Licence – Canada. NutraPlanner is not affiliated with or endorsed by Health Canada. Results are estimates
 from reference values, not a laboratory analysis and not medical advice.
+
+## Support
+
+hello@nutraplanner.com · setup guide: https://nutraplanner.com/canadian-nutrient-file/connector
 
 ## Licence
 

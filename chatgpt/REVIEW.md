@@ -15,6 +15,10 @@ cd chatgpt && zip -r ../nutraplanner-recipe-analyzer-chatgpt.zip plugin.json mcp
 Check `category` against the portal's list before upload: "Lifestyle" is a placeholder. OpenAI's pages show only
 "Productivity" as an example.
 
+## Contact
+
+Developer: NutraPlanner (https://nutraplanner.com). Support email: hello@nutraplanner.com.
+
 ## Authentication and reviewer access
 
 No authentication. No test account is needed: every tool works without signing in.

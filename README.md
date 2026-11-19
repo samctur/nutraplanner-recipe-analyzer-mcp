@@ -1,7 +1,8 @@
-# NutraPlanner Recipe Analyzer (Canadian Nutrient File 2026)
+# NutraPlanner Recipe Analyzer
 
-A free, no-sign-in [Model Context Protocol](https://modelcontextprotocol.io) server. It gives AI assistants such as
-Claude and ChatGPT two things:
+A free, no-sign-in [Model Context Protocol](https://modelcontextprotocol.io) server from
+[NutraPlanner](https://nutraplanner.com), the Canadian nutrition-planning platform for dietitians. It gives AI
+assistants such as Claude and ChatGPT two things:
 
 - the nutrition of a recipe, per serving;
 - Health Canada's **Canadian Nutrient File (CNF) 2026**, in English and French, with what changed since CNF 2015.
@@ -10,19 +11,24 @@ Claude and ChatGPT two things:
 https://nutraplanner.com/api/public/v1/cnf/mcp
 ```
 
-It is a remote server over Streamable HTTP. There is nothing to install, no account and no key.
+It is a remote server over Streamable HTTP. There is nothing to install, no account and no key. In the official MCP
+Registry it is `com.nutraplanner/recipe-analyzer`.
 
-This repository is the **listing kit**: the metadata, manifests and listing text that MCP directories need. It holds
-no server code. The server runs at NutraPlanner. Setup guide: https://nutraplanner.com/canadian-nutrient-file/connector
+- Setup guide: https://nutraplanner.com/canadian-nutrient-file/connector
+- The same data on the web: NutraPlanner's [Canadian Nutrient File Explorer](https://nutraplanner.com/canadian-nutrient-file)
+  and [recipe analyzer](https://nutraplanner.com/resources/tools/recipe-analyzer)
+- Support: hello@nutraplanner.com
 
-> Not affiliated with or endorsed by Health Canada. NutraPlanner is a Canadian nutrition-planning platform for
-> dietitians.
+This repository is the **listing kit**: the metadata, manifests, logo and listing text that MCP directories need. It
+holds no server code. The server runs at NutraPlanner.
+
+> Not affiliated with or endorsed by Health Canada.
 
 ## Add it to your assistant
 
 | Assistant | How |
 |---|---|
-| Claude (web, desktop, mobile) | Customize → Connectors → + → Add custom connector → paste the URL → no authentication |
+| Claude (web, desktop, mobile) | Customize → Connectors → + → Add custom connector → name it NutraPlanner Recipe Analyzer → paste the URL → no authentication |
 | ChatGPT | In developer mode, create an app with the URL and no authentication |
 | Claude Code | `claude mcp add --transport http nutraplanner-recipe-analyzer https://nutraplanner.com/api/public/v1/cnf/mcp` |
 | Cursor, VS Code, other clients | Add a remote (Streamable HTTP) server with the URL above |
@@ -44,7 +50,8 @@ All tools are read-only. Every tool carries `title`, `readOnlyHint: true`, `dest
 
 `analyze_recipe_text` returns **totals only**: per-serving nutrients and counts of the lines that were counted, left
 out or not matched. It does not say which food each line matched. For line-by-line control, the assistant can use
-`search_cnf_foods` with `compute_cnf_recipe`, or you can use the analyzer page with a free NutraPlanner account.
+`search_cnf_foods` with `compute_cnf_recipe`, or you can use
+[NutraPlanner's recipe analyzer](https://nutraplanner.com/resources/tools/recipe-analyzer) with a free account.
 
 ## Limits
 
@@ -67,12 +74,13 @@ These limits keep the service free and fast. Numbers can change; a refused call 
 - Results contain no personal or health information about you. Do not paste personal health information into a
   recipe.
 - Policy: https://nutraplanner.com/policies/privacy · Terms: https://nutraplanner.com/policies/tos ·
-  Contact: https://nutraplanner.com/contact
+  Support: hello@nutraplanner.com
 
 ## Data and attribution
 
 Nutrient values come from the **Canadian Nutrient File 2026, Health Canada**. Where CNF 2026 has no value, the 2015
-value is used and labelled. Every result names its source and links to a NutraPlanner page.
+value is used and labelled. Every result names its source and links to a NutraPlanner page. NutraPlanner
+calculates the results; Health Canada does not produce or endorse them.
 
 > Contains information licensed under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).
 
@@ -95,9 +103,9 @@ table and not medical advice.
 | `docker/servers/nutraplanner-recipe-analyzer/` | The entry for Docker's MCP Catalog (`docker/mcp-registry`) |
 | `gemini-extension.json` | A Gemini CLI extension that points at the server |
 | `listing/LISTING-COPY.md` | Names, one-liners, descriptions and example prompts for each directory, with character counts |
-| `assets/` | Icon and screenshot placeholders |
+| `assets/` | NutraPlanner's logo at the sizes the directories ask for, and screenshot placeholders |
 | `CHANGELOG.md` | Server versions as the directories see them |
 
 ## Support
 
-https://nutraplanner.com/contact
+Email hello@nutraplanner.com, or use https://nutraplanner.com/contact.
