@@ -6,10 +6,10 @@
   "version": "1.0.1",
   "websiteUrl": "https://nutraplanner.com/canadian-nutrient-file/connector",
   "icons": [
-    { "src": "https://nutraplanner.com/brand/nutraplanner/mark.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
     { "src": "https://nutraplanner.com/brand/nutraplanner/mark-48.png", "mimeType": "image/png", "sizes": ["48x48"] },
     { "src": "https://nutraplanner.com/brand/nutraplanner/mark-128.png", "mimeType": "image/png", "sizes": ["128x128"] },
-    { "src": "https://nutraplanner.com/brand/nutraplanner/mark-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+    { "src": "https://nutraplanner.com/brand/nutraplanner/mark-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://nutraplanner.com/brand/nutraplanner/mark.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
   ],
   "remotes": [
     { "type": "streamable-http", "url": "https://nutraplanner.com/api/public/v1/cnf/mcp" }
