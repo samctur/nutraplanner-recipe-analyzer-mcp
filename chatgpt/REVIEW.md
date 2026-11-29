@@ -26,14 +26,14 @@ No authentication. No test account is needed: every tool works without signing i
 ## Domain verification
 
 The portal gives a challenge token to host at `https://nutraplanner.com/.well-known/openai-apps-challenge` as plain
-text. The follow-up app PR adds a route that serves it from an environment variable, so the token can be set without
-a code change.
+text. App PR #822 serves it from the production setting `OPENAI_APPS_CHALLENGE` (Dokploy environment, then redeploy);
+the route answers 404 until it is set.
 
 ## Positive test cases (5)
 
 | # | Prompt | Expected tools | Expected behaviour |
 |---|---|---|---|
-| 1 | "How many calories per serving are in this recipe? It makes 4 servings: 2 cups all-purpose flour, 1 cup 2% milk, 2 large eggs, 2 tbsp butter." | `analyze_recipe_text` | Per-serving energy and macronutrients for 4 servings, how many of the 4 lines were counted, and the CNF 2026 source line. |
+| 1 | "How many calories per serving are in this recipe? It makes 4 servings: 2 cups all-purpose flour, 1 cup milk, 2 large eggs, 2 tbsp butter." | `analyze_recipe_text` | Per-serving energy and macronutrients for 4 servings, how many of the 4 lines were counted, and the CNF 2026 source line. |
 | 2 | "How much sodium is in 100 g of cheddar cheese in the Canadian Nutrient File 2026?" | `search_cnf_foods`, `get_cnf_food` | Names the CNF food and code, gives sodium in mg per 100 g, cites CNF 2026. |
 | 3 | "Did the protein value for chickpeas, canned, change between CNF 2015 and CNF 2026?" | `search_cnf_foods`, `compare_cnf_editions` | States both editions' values and whether the value was revised. |
 | 4 | "Quelle est la teneur en fer des lentilles bouillies, selon le Fichier canadien sur les éléments nutritifs?" | `search_cnf_foods`, `get_cnf_food` | Answers in French with iron per 100 g and the CNF food's French name. |

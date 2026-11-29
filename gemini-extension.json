@@ -1,6 +1,6 @@
 {
   "name": "nutraplanner-recipe-analyzer",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "NutraPlanner Recipe Analyzer: recipe nutrition and food lookups from Health Canada's Canadian Nutrient File 2026, in English and French. No sign-in. https://nutraplanner.com",
   "mcpServers": {
     "nutraplanner-recipe-analyzer": {

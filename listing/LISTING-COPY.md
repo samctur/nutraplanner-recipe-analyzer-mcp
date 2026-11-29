@@ -46,23 +46,21 @@ Shared facts:
 - **Icon**: `assets/nutraplanner-tile-512.png`.
 - **Data handling**: the API is our own (NutraPlanner hosts Health Canada's open data files and runs its own
   calculation). Personal health data: **no**. Sponsored content: **no**.
-- **Description** (≤ 2,000), **1.0.1** (1229):
+- **Description** (≤ 2,000), **1.1.0** (1348):
 
 ```
 NutraPlanner Recipe Analyzer gives Claude Health Canada's Canadian Nutrient File (CNF) 2026, the reference food composition database for Canada, in English and French. It is built by NutraPlanner (https://nutraplanner.com), the Canadian nutrition-planning platform for dietitians.
 
-Paste an ingredient list and ask for nutrition per serving: Claude matches each ingredient to a CNF food, so you see exactly what was counted. You can also look up any CNF food's nutrients per 100 g and Health Canada's household measures (1 cup, 1 tbsp, 1 medium), and see which values changed between CNF 2015 and CNF 2026.
+Paste an ingredient list and ask for nutrition per serving. Claude can return quick totals, or match each ingredient to a CNF food so you see exactly what was counted. You can also look up any CNF food's nutrients per 100 g and Health Canada's household measures (1 cup, 1 tbsp, 1 medium), and see which values changed between CNF 2015 and CNF 2026.
 
 Who it is for: dietitians, nutrition students, recipe developers and home cooks who want Canadian values rather than US data.
 
-No sign-in, no account and no key. Requests are rate-limited. NutraPlanner does not log or keep the text you send. Setup guide and support: https://nutraplanner.com/canadian-nutrient-file/connector, hello@nutraplanner.com.
+No sign-in, no account and no key. Requests are rate-limited. NutraPlanner does not log or keep the recipes or food names you send; to enforce limits it keeps keyed hashes of ingredient names for about a day. Setup guide and support: https://nutraplanner.com/canadian-nutrient-file/connector, hello@nutraplanner.com.
 
 Values are estimates from published reference data: not a laboratory analysis, not a Nutrition Facts table and not medical advice. Contains information licensed under the Open Government Licence – Canada. NutraPlanner is not affiliated with or endorsed by Health Canada.
 ```
 
-- **1.1.0** swap (1254): replace the second paragraph's first sentence with: "Paste an ingredient list and ask
-  for nutrition per serving. Claude can return quick totals, or match each ingredient to a CNF food so you see exactly
-  what was counted."
+- The 1.1.0 swap (quick totals or a per-line match) is applied above; 1.1.0 is live (app PR #820, 2026-11-29).
 - **No practitioner-connector sentence** (council 2026-11-19, M2): a pointer to a product nobody can install from the
   directory reads as promotion under the Directory Policy. The connector page describes the practitioner path instead.
   Once the practitioner connector is itself listed, add one sentence that names that listing, for example "For saved
@@ -98,7 +96,7 @@ CONTRIBUTING.md at the time of the PR; the account that opens the PR must have s
 
 ## Example prompts (all directories)
 
-1. "How many calories per serving are in this recipe? It makes 4 servings: 2 cups all-purpose flour, 1 cup 2% milk,
+1. "How many calories per serving are in this recipe? It makes 4 servings: 2 cups all-purpose flour, 1 cup milk,
    2 large eggs, 2 tbsp butter." (1.1.0; on 1.0.1 Claude matches each line itself)
 2. "How much sodium is in 100 g of cheddar cheese in the Canadian Nutrient File 2026?"
 3. "Did the protein value for canned chickpeas change between CNF 2015 and CNF 2026?"

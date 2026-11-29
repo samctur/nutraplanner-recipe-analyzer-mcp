@@ -3,12 +3,14 @@
 Versions of the server as the directories see them (`server.json` `version`, the MCP `serverInfo.version`). Each
 directory release follows a deployed server; this repository holds no server code.
 
-## 1.1.0 (planned)
+## 1.1.0 (live 2026-11-29, app PR #820)
 
 - New tool `analyze_recipe_text`: a pasted ingredient list in, nutrients per serving out, with counts of the lines
-  that were counted, left out or not matched. Totals only.
-- Larger shared allowance for AI-assistant platforms that call from shared servers (Anthropic and OpenAI), with
-  per-session and per-platform daily limits.
+  that were counted, left out or not matched (by line number). Totals only; never the food a line matched.
+- `initialize` issues a signed `Mcp-Session-Id`. Callers from Claude's shared servers are counted per session, within
+  a daily allowance shared by all Claude users that also caps new ingredient names.
+- OpenAI's ChatGPT ranges get the same treatment once app PR #822 is deployed; until then ChatGPT calls count as
+  ordinary addresses (20 recipe analyses a day each).
 
 ## 1.0.1 (2026-11-19)
 
