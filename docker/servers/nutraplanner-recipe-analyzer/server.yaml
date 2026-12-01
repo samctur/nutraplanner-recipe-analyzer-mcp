@@ -1,7 +1,7 @@
 name: nutraplanner-recipe-analyzer
 type: remote
 meta:
-  category: health
+  category: healthcare
   tags:
     - nutraplanner
     - nutrition

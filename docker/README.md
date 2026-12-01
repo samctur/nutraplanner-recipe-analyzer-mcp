@@ -8,6 +8,5 @@ because the server needs no sign-in.
 Docker asks every PR to share test credentials through a form. There are none: say so in the PR description ("no
 authentication; every tool works anonymously").
 
-Check `meta.category` against the categories other entries in the catalog use before opening the PR ("health" is a
-guess). After approval, Docker says the entry appears within 24 hours in the MCP Catalog and Docker Desktop's MCP
+`meta.category` is `healthcare`, the closest category the catalog already uses. After approval, Docker says the entry appears within 24 hours in the MCP Catalog and Docker Desktop's MCP
 Toolkit.
