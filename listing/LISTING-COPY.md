@@ -3,8 +3,8 @@
 One server, one listing per directory, under one name everywhere: **NutraPlanner Recipe Analyzer** (registry
 `com.nutraplanner/recipe-analyzer`). Every listing names NutraPlanner and links https://nutraplanner.com, in natural
 copy with no keyword stuffing; directories reject spammy listings. The text below is written to each directory's
-limits (counts include spaces). **1.0.1** (four CNF tools, the NutraPlanner name and logo) ships with app PR #732: submit nothing until it is deployed and the icon and proof URLs answer 200. **1.1.0** adds `analyze_recipe_text`; swap the marked sentence
-when it is deployed, because every directory requires the text to match what the tools do.
+limits (counts include spaces). Every directory requires the text to match what the tools do, so update it with each
+server version.
 
 Shared facts:
 
@@ -12,7 +12,7 @@ Shared facts:
 |---|---|
 | Server URL | `https://nutraplanner.com/api/public/v1/cnf/mcp` (Streamable HTTP, no authentication) |
 | Documentation | https://nutraplanner.com/canadian-nutrient-file/connector |
-| Privacy policy | https://nutraplanner.com/policies/privacy (needs the connector lines first: see the plan) |
+| Privacy policy | https://nutraplanner.com/policies/privacy |
 | Terms | https://nutraplanner.com/policies/tos |
 | Support email | **hello@nutraplanner.com** (wherever a form asks for a support contact) |
 | Support page | https://nutraplanner.com/contact (for forms that want a URL) |
@@ -60,9 +60,8 @@ No sign-in, no account and no key. Requests are rate-limited. NutraPlanner does 
 Values are estimates from published reference data: not a laboratory analysis, not a Nutrition Facts table and not medical advice. Contains information licensed under the Open Government Licence – Canada. NutraPlanner is not affiliated with or endorsed by Health Canada.
 ```
 
-- The 1.1.0 swap (quick totals or a per-line match) is applied above; 1.1.0 is live (app PR #820, 2026-11-29).
-- **No practitioner-connector sentence** (council 2026-11-19, M2): a pointer to a product nobody can install from the
-  directory reads as promotion under the Directory Policy. The connector page describes the practitioner path instead.
+- **No practitioner-connector sentence** yet: a pointer to a product nobody can install from the directory reads as
+  promotion under the Directory Policy. The connector page describes the practitioner path instead.
   Once the practitioner connector is itself listed, add one sentence that names that listing, for example "For saved
   recipes and meal-plan templates, NutraPlanner's practitioner connector is listed separately."
 
@@ -97,7 +96,7 @@ CONTRIBUTING.md at the time of the PR; the account that opens the PR must have s
 ## Example prompts (all directories)
 
 1. "How many calories per serving are in this recipe? It makes 4 servings: 2 cups all-purpose flour, 1 cup milk,
-   2 large eggs, 2 tbsp butter." (1.1.0; on 1.0.1 Claude matches each line itself)
+   2 large eggs, 2 tbsp butter."
 2. "How much sodium is in 100 g of cheddar cheese in the Canadian Nutrient File 2026?"
 3. "Did the protein value for canned chickpeas change between CNF 2015 and CNF 2026?"
 4. "Quelle est la teneur en fer des lentilles bouillies, selon le Fichier canadien sur les éléments nutritifs?"

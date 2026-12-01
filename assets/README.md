@@ -1,7 +1,6 @@
 # Assets
 
-NutraPlanner's mark, exactly as the site serves it (`public/favicon.svg` in the app), rasterised without redrawing by
-the app's `scripts/brand/export-connector-icons.mjs`. Re-run that script after any logo change.
+NutraPlanner's mark, exactly as nutraplanner.com serves it, rasterised without redrawing.
 
 | File | Use it for |
 |---|---|
@@ -11,7 +10,7 @@ the app's `scripts/brand/export-connector-icons.mjs`. Re-run that script after a
 | `nutraplanner-tile-400.png` | Cline's MCP Marketplace (asks for 400 x 400) |
 | `../chatgpt/assets/icon.png` | ChatGPT `composerIcon`: `nutraplanner-mark-128.png` |
 
-Still to come (owner, once 1.1.0 is live): `screenshot-1.png` … `screenshot-5.png`, PNG at least 1000 px wide,
+Still to come: `screenshot-1.png` … `screenshot-5.png`, PNG at least 1000 px wide,
 cropped to the assistant's answer, for directories that show screenshots (mcp.so, MCP Market, Glama) and the README
 once public. Claude's directory asks for screenshots only for MCP Apps (interactive UI), so this server does not need
 them there. Suggested shots: (1) a pasted recipe and its per-serving totals; (2) a CNF food lookup in French; (3) a

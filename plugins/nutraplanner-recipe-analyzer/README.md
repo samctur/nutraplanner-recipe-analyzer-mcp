@@ -19,7 +19,6 @@ In Claude Code (2.1.275 or later):
 /plugin install nutraplanner-recipe-analyzer --marketplace samctur/nutraplanner-recipe-analyzer-mcp
 ```
 
-This works only for people who can read the repository, so for now (while it is private) only its collaborators.
 Once the plugin is listed in Anthropic's directory, add it from claude.ai instead.
 
 ## What it sends, and to whom

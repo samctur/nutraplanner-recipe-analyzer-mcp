@@ -1,7 +1,7 @@
 # Docker MCP Catalog entry
 
 Copy `servers/nutraplanner-recipe-analyzer/` into a fork of https://github.com/docker/mcp-registry and open a pull
-request (owner's GitHub account). Docker's CONTRIBUTING.md has a section for remote servers: `type: remote`, an empty
+request from NutraPlanner's GitHub account. Docker's CONTRIBUTING.md has a section for remote servers: `type: remote`, an empty
 `tools.json` (tools are discovered at run time) and a `readme.md` with the documentation link. No `oauth` block,
 because the server needs no sign-in.
 

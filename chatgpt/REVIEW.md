@@ -1,7 +1,7 @@
 # ChatGPT plugin: review details
 
-The submission portal (platform.openai.com → Plugins → Upload new or existing plugin) asks for these. Submit **after
-server 1.1.0 is deployed** (the `analyze_recipe_text` tool), because the first example prompt and test case 1 use it.
+The submission portal (platform.openai.com → Plugins → Upload new or existing plugin) asks for these. The first example
+prompt and test case 1 use `analyze_recipe_text` (server 1.1.0).
 
 ## Package
 
@@ -26,8 +26,7 @@ No authentication. No test account is needed: every tool works without signing i
 ## Domain verification
 
 The portal gives a challenge token to host at `https://nutraplanner.com/.well-known/openai-apps-challenge` as plain
-text. App PR #822 serves it from the production setting `OPENAI_APPS_CHALLENGE` (Dokploy environment, then redeploy);
-the route answers 404 until it is set.
+text. NutraPlanner sets the token on its server; the address answers 404 until then.
 
 ## Positive test cases (5)
 
@@ -50,7 +49,7 @@ the route answers 404 until it is set.
 ## Video walkthrough
 
 The portal asks for a reviewer-accessible video URL. Record test cases 1, 2 and 5 in ChatGPT developer mode (2–3
-minutes, unlisted). Owner step.
+minutes, unlisted).
 
 ## Release notes (1.1.0)
 
