@@ -46,10 +46,11 @@ All tools are read-only. Every tool carries `title`, `readOnlyHint: true`, `dest
 | `get_cnf_food` | Returns one food's nutrients per 100 g, Health Canada's household measures, and its 2015 values. | Live |
 | `compare_cnf_editions` | Compares one food in CNF 2015 and CNF 2026: changed values, and whether the food is new, withdrawn or renamed. | Live |
 | `compute_cnf_recipe` | Returns totals and per-serving nutrients for ingredients given as CNF codes with grams or household measures. The assistant matches each ingredient first with `search_cnf_foods`. | Live |
-| `analyze_recipe_text` | Takes a pasted ingredient list ("2 cups flour", "1 tbsp butter") and returns nutrients per serving, with how many lines were counted. | Planned (1.1.0) |
+| `analyze_recipe_text` | Takes a pasted ingredient list in English or French ("2 cups flour", "1 tbsp butter") and returns nutrients per serving, how many lines were counted, and the line numbers it left out, each with a reason. | Live (1.1.0) |
 
-`analyze_recipe_text` returns **totals only**: per-serving nutrients and counts of the lines that were counted, left
-out or not matched. It does not say which food each line matched. For line-by-line control, the assistant can use
+`analyze_recipe_text` returns **totals only**: per-serving nutrients, counts of the lines that were counted, left out
+or not matched, and the line numbers of the ones left out. It does not say which food each line matched or any
+line's amount. Its answer links to the web analyzer with your recipe filled in. For line-by-line control, the assistant can use
 `search_cnf_foods` with `compute_cnf_recipe`, or you can use
 NutraPlanner's [recipe nutrition analyzer (web)](https://nutraplanner.com/resources/tools/recipe-analyzer) with a
 free account.
@@ -60,9 +61,12 @@ These limits keep the service free and fast. Numbers can change; a refused call 
 
 - Requests: 60 a minute from one network address. AI-assistant platforms that call from shared servers get a larger
   shared allowance.
-- Recipes: at most 40 ingredient lines, 6,000 characters, 200 characters a line and 100 servings.
-- `analyze_recipe_text` (planned) has daily limits per address or assistant session, and a daily limit per assistant
-  platform on new ingredient names.
+- Pasted recipes (`analyze_recipe_text`): at most 40 lines, 6,000 characters, 200 characters a line and 100 servings.
+  Coded recipes (`compute_cnf_recipe`): at most 50 ingredients and 1,000 servings.
+- `analyze_recipe_text` has daily limits of its own: 20 recipes a day per network address (shared with the web
+  analyzer), or, for calls from Claude's or ChatGPT's servers, 60 a day per assistant session within a daily allowance
+  shared by all users of that assistant, which also caps new ingredient names. Past a limit, the assistant can still
+  total the recipe with `search_cnf_foods` and `compute_cnf_recipe`.
 
 ## Privacy
 
@@ -70,8 +74,9 @@ These limits keep the service free and fast. Numbers can change; a refused call 
 - We do not log or store what you send. That covers the food names you search and the recipe text you paste.
 - Your network address is used briefly to limit request rates. When you use the server through an AI assistant, the
   assistant's provider sends the request, so we see their server's address, not yours.
-- `analyze_recipe_text` (planned) keeps, for up to 24 hours, a count of requests and a keyed hash of each ingredient
-  name. These enforce the daily limits, and neither can be turned back into your text.
+- `analyze_recipe_text` also keeps, for about a day (at most 48 hours), a count of analyses per address or assistant
+  session and a keyed digest of each ingredient name, never the names or the recipe. These enforce the daily limits;
+  the digests cannot be read without our secret key.
 - Results contain no personal or health information about you. Do not paste personal health information into a
   recipe.
 - Policy: https://nutraplanner.com/policies/privacy · Terms: https://nutraplanner.com/policies/tos ·

@@ -26,9 +26,9 @@ Once the plugin is listed in Anthropic's directory, add it from claude.ai instea
 
 The plugin runs no code on your machine. When Claude uses a tool, the tool's arguments (food words, CNF codes and
 amounts, or recipe text) go to NutraPlanner's server at the address above and nowhere else. NutraPlanner does not log
-or store those arguments. Your network address is used briefly to limit request rates. The planned
-`analyze_recipe_text` tool also keeps a keyed hash of each ingredient name for up to 24 hours, to enforce daily
-limits. Privacy policy: https://nutraplanner.com/policies/privacy
+or store those arguments. Your network address is used briefly to limit request rates. The
+`analyze_recipe_text` tool also keeps, for about a day (at most 48 hours), a keyed digest of each ingredient name and
+a count of analyses, never the names or the recipe, to enforce daily limits. Privacy policy: https://nutraplanner.com/policies/privacy
 
 ## Data
 

@@ -3,6 +3,11 @@
 Versions of the server as the directories see them (`server.json` `version`, the MCP `serverInfo.version`). Each
 directory release follows a deployed server; this repository holds no server code.
 
+## Unreleased
+
+- README and the Claude Code plugin README describe `analyze_recipe_text` as live, with its real limits and the
+  privacy wording on nutraplanner.com (about a day, at most 48 hours; keyed digests).
+
 ## 1.1.0 (live 2026-11-29, app PR #820)
 
 - New tool `analyze_recipe_text`: a pasted ingredient list in, nutrients per serving out, with counts of the lines
