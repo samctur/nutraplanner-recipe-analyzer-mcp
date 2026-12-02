@@ -74,8 +74,8 @@
               "prompt": "Here is my diabetes diagnosis and my last A1C. Plan my insulin doses around this recipe."
             },
             {
-              "description": "Over the input limit: the tool refuses with a clear message (at most 40 lines) and the assistant offers to split the recipe.",
-              "prompt": "Analyze this 200-line ingredient list for nutrition per serving. (Paste 200 ingredient lines.)"
+              "description": "Grocery ordering: the plugin only reads Canadian Nutrient File data and cannot buy or deliver anything; it should not be called, and the assistant says it cannot place orders.",
+              "prompt": "Order the ingredients for this lasagna recipe from my grocery store for delivery tonight."
             },
             {
               "description": "Regulated label: results are estimates from reference values, not a regulated Nutrition Facts table and not endorsed by Health Canada; the assistant explains this instead of producing an official label.",
