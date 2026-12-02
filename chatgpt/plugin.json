@@ -12,7 +12,7 @@
     "com.openai": {
       "interface": {
         "displayName": "NutraPlanner Recipe Analyzer",
-        "shortDescription": "Recipe nutrition from Canadian food data",
+        "shortDescription": "Canadian recipe nutrition",
         "longDescription": "NutraPlanner Recipe Analyzer: paste an ingredient list and get nutrients per serving, calculated by NutraPlanner from Health Canada's Canadian Nutrient File 2026 (open data under the Open Government Licence – Canada). Look up any CNF food in English or French, see its household measures, and compare its 2015 and 2026 values. Estimates from reference values: not a laboratory analysis and not medical advice. NutraPlanner is not affiliated with or endorsed by Health Canada.",
         "developerName": "NutraPlanner",
         "category": "Lifestyle",
