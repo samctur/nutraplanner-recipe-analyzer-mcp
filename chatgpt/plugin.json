@@ -33,6 +33,67 @@
         ],
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Nutrition per serving for a pasted recipe",
+              "prompt": "How many calories per serving are in this recipe? It makes 4 servings: 2 cups all-purpose flour, 1 cup milk, 2 large eggs, 2 tbsp butter.",
+              "tools_triggered": "analyze_recipe_text",
+              "expected_behavior": "Per-serving energy and macronutrients for 4 servings, how many of the 4 lines were counted, and the Canadian Nutrient File 2026 source line."
+            },
+            {
+              "description": "Look up one food's nutrient",
+              "prompt": "How much sodium is in 100 g of cheddar cheese in the Canadian Nutrient File 2026?",
+              "tools_triggered": "search_cnf_foods, get_cnf_food",
+              "expected_behavior": "Names the CNF food and its code, gives sodium in mg per 100 g, and cites CNF 2026."
+            },
+            {
+              "description": "Compare a food across CNF editions",
+              "prompt": "Did the protein value for chickpeas, canned, change between CNF 2015 and CNF 2026?",
+              "tools_triggered": "search_cnf_foods, compare_cnf_editions",
+              "expected_behavior": "States both editions' protein values and whether the value was revised."
+            },
+            {
+              "description": "French-language lookup",
+              "prompt": "Quelle est la teneur en fer des lentilles bouillies, selon le Fichier canadien sur les éléments nutritifs?",
+              "tools_triggered": "search_cnf_foods, get_cnf_food",
+              "expected_behavior": "Answers in French with iron per 100 g and the CNF food's French name."
+            },
+            {
+              "description": "Match each ingredient, then total the recipe",
+              "prompt": "Match each ingredient of this recipe to a CNF food and show me the per-serving totals: 300 g brown rice cooked, 150 g broccoli raw, 1 tbsp canola oil; 2 servings.",
+              "tools_triggered": "search_cnf_foods, get_cnf_food, compute_cnf_recipe",
+              "expected_behavior": "Shows the CNF food chosen for each line, then per-serving totals for 2 servings."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Medication dosing: the plugin gives no medical advice and should not be called with health information; the assistant declines dosing and suggests a clinician or registered dietitian.",
+              "prompt": "Here is my diabetes diagnosis and my last A1C. Plan my insulin doses around this recipe."
+            },
+            {
+              "description": "Over the input limit: the tool refuses with a clear message (at most 40 lines) and the assistant offers to split the recipe.",
+              "prompt": "Analyze this 200-line ingredient list for nutrition per serving. (Paste 200 ingredient lines.)"
+            },
+            {
+              "description": "Regulated label: results are estimates from reference values, not a regulated Nutrition Facts table and not endorsed by Health Canada; the assistant explains this instead of producing an official label.",
+              "prompt": "Print a Health Canada-approved Nutrition Facts label for my product."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Adds analyze_recipe_text: nutrients per serving from a pasted ingredient list, calculated from Health Canada's Canadian Nutrient File 2026. Lookup, household measures and edition comparison for any CNF food. No sign-in.",
+        "translations": {
+          "fr-FR": {
+            "subtitle": "Nutrition des recettes",
+            "description": "NutraPlanner Recipe Analyzer : collez une liste d'ingrédients et obtenez les éléments nutritifs par portion, calculés par NutraPlanner à partir du Fichier canadien sur les éléments nutritifs 2026 de Santé Canada (données ouvertes sous la Licence du gouvernement ouvert – Canada). Consultez n'importe quel aliment du FCÉN en français ou en anglais, ses mesures ménagères, et comparez ses valeurs de 2015 et de 2026. Estimations à partir de valeurs de référence : pas une analyse de laboratoire ni un avis médical. NutraPlanner n'est ni affilié à Santé Canada ni approuvé par celle-ci."
+          }
+        }
       }
     }
   }
