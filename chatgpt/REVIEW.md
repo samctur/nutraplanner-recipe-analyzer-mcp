@@ -12,8 +12,9 @@ are in `assets/`. Leave out `REVIEW.md` and `assets/README.md`.
 cd chatgpt && zip -r ../nutraplanner-recipe-analyzer-chatgpt.zip plugin.json mcp.json assets/logo.png assets/icon.png
 ```
 
-Check `category` against the portal's list before upload: "Lifestyle" is a placeholder. OpenAI's pages show only
-"Productivity" as an example.
+Category: "Education & Research" (OpenAI's list: Productivity, Creativity, Developer Tools, Business & Operations,
+Data & Analytics, Communication, Education & Research, Security, Finance, Healthcare, Travel, Entertainment, Other).
+Starter prompts: at most 3, each at most 128 characters.
 
 ## Contact
 

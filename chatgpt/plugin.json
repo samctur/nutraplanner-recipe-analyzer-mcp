@@ -15,16 +15,19 @@
         "shortDescription": "Canadian recipe nutrition",
         "longDescription": "NutraPlanner Recipe Analyzer: paste an ingredient list and get nutrients per serving, calculated by NutraPlanner from Health Canada's Canadian Nutrient File 2026 (open data under the Open Government Licence – Canada). Look up any CNF food in English or French, see its household measures, and compare its 2015 and 2026 values. Estimates from reference values: not a laboratory analysis and not medical advice. NutraPlanner is not affiliated with or endorsed by Health Canada.",
         "developerName": "NutraPlanner",
-        "category": "Lifestyle",
+        "category": "Education & Research",
         "capabilities": [
-          "Read"
+          "Nutrients per serving for a pasted ingredient list",
+          "Look up Canadian Nutrient File foods in English or French",
+          "Household measures with their gram weights",
+          "Compare a food's CNF 2015 and CNF 2026 values"
         ],
         "websiteURL": "https://nutraplanner.com/canadian-nutrient-file/connector",
         "supportURL": "https://nutraplanner.com/contact",
         "privacyPolicyURL": "https://nutraplanner.com/policies/privacy",
         "termsOfServiceURL": "https://nutraplanner.com/policies/tos",
         "defaultPrompt": [
-          "How many calories per serving are in this recipe? It makes 4 servings: 2 cups all-purpose flour, 1 cup milk, 2 eggs, 2 tbsp butter.",
+          "How many calories per serving? Makes 4: 2 cups all-purpose flour, 1 cup milk, 2 eggs, 2 tbsp butter.",
           "How much sodium is in 100 g of cheddar cheese in the Canadian Nutrient File 2026?",
           "Did the protein value for cooked chickpeas change between CNF 2015 and CNF 2026?"
         ],
