@@ -1,7 +1,7 @@
 # NutraPlanner Recipe Analyzer
 
 A free, no-sign-in [Model Context Protocol](https://modelcontextprotocol.io) server from
-[NutraPlanner](https://nutraplanner.com), the Canadian nutrition-planning platform for dietitians. It gives AI
+[NutraPlanner](https://nutraplanner.com/?utm_source=github&utm_medium=listing&utm_campaign=recipe_analyzer), the Canadian nutrition-planning platform for dietitians. It gives AI
 assistants such as Claude and ChatGPT two things:
 
 - the nutrition of a recipe, per serving;
@@ -14,15 +14,60 @@ https://nutraplanner.com/api/public/v1/cnf/mcp
 It is a remote server over Streamable HTTP. There is nothing to install, no account and no key. In the official MCP
 Registry it is `com.nutraplanner/recipe-analyzer`.
 
-- Setup guide: https://nutraplanner.com/canadian-nutrient-file/connector
-- The same data on the web: NutraPlanner's [Canadian Nutrient File Explorer](https://nutraplanner.com/canadian-nutrient-file)
-  and [recipe nutrition analyzer (web)](https://nutraplanner.com/resources/tools/recipe-analyzer)
+- Setup guide: [nutraplanner.com/canadian-nutrient-file/connector](https://nutraplanner.com/canadian-nutrient-file/connector?utm_source=github&utm_medium=listing&utm_campaign=recipe_analyzer)
+- The same data on the web: NutraPlanner's [Canadian Nutrient File Explorer](https://nutraplanner.com/canadian-nutrient-file?utm_source=github&utm_medium=listing&utm_campaign=recipe_analyzer)
+  and [recipe nutrition analyzer (web)](https://nutraplanner.com/resources/tools/recipe-analyzer?utm_source=github&utm_medium=listing&utm_campaign=recipe_analyzer)
 - Support: hello@nutraplanner.com
 
 This repository is the **listing kit**: the metadata, manifests, logo and listing text that MCP directories need. It
 holds no server code. The server runs at NutraPlanner.
 
 > Not affiliated with or endorsed by Health Canada.
+
+**En français :** voir [En français](#en-français).
+
+## En français
+
+**NutraPlanner Recipe Analyzer** est un serveur [Model Context Protocol](https://modelcontextprotocol.io) gratuit,
+sans connexion, de [NutraPlanner](https://nutraplanner.com/fr?utm_source=github&utm_medium=listing&utm_campaign=recipe_analyzer), la plateforme canadienne de planification nutritionnelle pour les
+diététistes. Il donne aux assistants d'IA comme Claude et ChatGPT :
+
+- la valeur nutritive d'une recette, par portion;
+- le **Fichier canadien sur les éléments nutritifs (FCÉN) 2026** de Santé Canada, en français et en anglais, avec ce qui
+  a changé depuis le FCÉN 2015.
+
+```
+https://nutraplanner.com/api/public/v1/cnf/mcp
+```
+
+Aucune installation, aucun compte, aucune clé. Dans Claude ou ChatGPT, ajoutez un connecteur personnalisé avec cette
+adresse, sans authentification, ou ajoutez-le depuis le répertoire de l'assistant lorsque la fiche y est publiée.
+
+Vous pouvez écrire en français : collez une liste d'ingrédients (« 2 tasses de farine », « 1 c. à soupe de beurre ») et
+demandez la valeur nutritive par portion, ou cherchez un aliment du FCÉN par son nom français.
+
+| Outil | Ce qu'il fait |
+|---|---|
+| `analyze_recipe_text` | Éléments nutritifs par portion d'une liste d'ingrédients collée, en français ou en anglais, avec le nombre de lignes comptées et les lignes laissées de côté. |
+| `search_cnf_foods` | Trouve les aliments du FCÉN 2026 (et ceux du FCÉN 2015 retirés en 2026) par leur nom français ou anglais. |
+| `get_cnf_food` | Éléments nutritifs d'un aliment pour 100 g, mesures ménagères de Santé Canada et valeurs 2015. |
+| `compare_cnf_editions` | Compare un aliment dans le FCÉN 2015 et le FCÉN 2026. |
+| `compute_cnf_recipe` | Totaux et valeurs par portion d'ingrédients donnés par code du FCÉN, en grammes ou en mesures ménagères. |
+
+- Le même calcul sur le Web : le [calculateur nutritionnel de recette](https://nutraplanner.com/fr/outils/calculateur-nutritionnel-recette?utm_source=github&utm_medium=listing&utm_campaign=recipe_analyzer) de NutraPlanner.
+- Confidentialité : aucun compte, aucun témoin, aucune connexion. Nous ne journalisons ni ne conservons ce que vous
+  envoyez. Pour appliquer les limites quotidiennes, `analyze_recipe_text` garde environ une journée un compte
+  d'analyses et une empreinte chiffrée de chaque nom d'ingrédient, jamais les noms ni la recette. Détails (en anglais) :
+  [politique de confidentialité](https://nutraplanner.com/policies/privacy).
+- Soutien : hello@nutraplanner.com
+
+Les valeurs proviennent du **Fichier canadien sur les éléments nutritifs 2026, Santé Canada**. NutraPlanner calcule
+les résultats; Santé Canada ne les produit pas et ne les approuve pas. Contient des informations visées par la
+[Licence du gouvernement ouvert – Canada](https://ouvert.canada.ca/fr/licence-du-gouvernement-ouvert-canada). Les
+résultats sont des estimations à partir de valeurs de référence publiées : ni une analyse de laboratoire, ni un tableau
+de la valeur nutritive, ni un avis médical.
+
+> NutraPlanner n'est pas affilié à Santé Canada ni approuvé par Santé Canada.
 
 ## Add it to your assistant
 
@@ -52,7 +97,7 @@ All tools are read-only. Every tool carries `title`, `readOnlyHint: true`, `dest
 or not matched, and the line numbers of the ones left out. It does not say which food each line matched or any
 line's amount. Its answer links to the web analyzer with your recipe filled in. For line-by-line control, the assistant can use
 `search_cnf_foods` with `compute_cnf_recipe`, or you can use
-NutraPlanner's [recipe nutrition analyzer (web)](https://nutraplanner.com/resources/tools/recipe-analyzer) with a
+NutraPlanner's [recipe nutrition analyzer (web)](https://nutraplanner.com/resources/tools/recipe-analyzer?utm_source=github&utm_medium=listing&utm_campaign=recipe_analyzer) with a
 free account.
 
 ## Limits
