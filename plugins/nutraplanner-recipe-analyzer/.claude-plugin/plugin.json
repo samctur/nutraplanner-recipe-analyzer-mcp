@@ -19,5 +19,9 @@
     "dietitian",
     "french"
   ],
-  "privacyPolicyUrl": "https://nutraplanner.com/policies/privacy"
+  "privacyPolicyUrl": "https://nutraplanner.com/policies/privacy",
+  "repository": "https://github.com/samctur/nutraplanner-recipe-analyzer-mcp",
+  "documentationUrl": "https://nutraplanner.com/canadian-nutrient-file/connector",
+  "supportUrl": "https://nutraplanner.com/contact",
+  "termsOfServiceUrl": "https://nutraplanner.com/policies/tos"
 }
