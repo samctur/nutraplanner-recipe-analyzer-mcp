@@ -3,8 +3,21 @@
   "displayName": "NutraPlanner Recipe Analyzer",
   "version": "1.1.0",
   "description": "NutraPlanner Recipe Analyzer: recipe nutrition and food lookups from Health Canada's Canadian Nutrient File 2026, in English and French. Remote server, no sign-in.",
-  "author": { "name": "NutraPlanner", "email": "hello@nutraplanner.com", "url": "https://nutraplanner.com" },
+  "author": {
+    "name": "NutraPlanner",
+    "email": "hello@nutraplanner.com",
+    "url": "https://nutraplanner.com"
+  },
   "homepage": "https://nutraplanner.com/canadian-nutrient-file/connector",
   "license": "MIT",
-  "keywords": ["nutraplanner", "nutrition", "recipe", "canadian-nutrient-file", "health-canada", "dietitian", "french"]
+  "keywords": [
+    "nutraplanner",
+    "nutrition",
+    "recipe",
+    "canadian-nutrient-file",
+    "health-canada",
+    "dietitian",
+    "french"
+  ],
+  "privacyPolicyUrl": "https://nutraplanner.com/policies/privacy"
 }
