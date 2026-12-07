@@ -3,7 +3,7 @@
   "mcpServers": {
     "nutraplanner-recipe-analyzer": {
       "type": "streamable-http",
-      "url": "https://nutraplanner.com/api/public/v1/cnf/mcp",
+      "url": "https://cnf.nutraplanner.com/api/public/v1/cnf/mcp",
       "extensions": {
         "com.openai": {
           "auth": {
