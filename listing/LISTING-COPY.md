@@ -110,3 +110,28 @@ CONTRIBUTING.md at the time of the PR; the account that opens the PR must have s
   for 400 x 400), `assets/nutraplanner-tile-512.png` elsewhere.
 - **Short description** (fits 120): `NutraPlanner's recipe nutrition and food lookups from Health Canada's Canadian Nutrient File 2026, EN/FR.` (105)
 - **Long description**: reuse the Claude description above.
+
+## Link tags (where a visit came from)
+
+Every link from a listing to a nutraplanner.com page carries tags naming the listing, so the site's analytics can
+say where a visit came from. That matters most when the click comes from a desktop or mobile app, which sends no
+referrer. The site counts only the values listed in `src/lib/attribution/ownLinkTags.ts` (NutraPlanner PR #900) and
+drops any other tag. Add a new listing's source there first.
+
+Pattern: `?utm_source=<source>&utm_medium=listing&utm_campaign=recipe_analyzer`. Tag only links to pages, never the MCP
+server URL, the privacy policy, the terms or the contact address.
+
+| Listing | `utm_source` | Link to tag | Status |
+|---|---|---|---|
+| Claude Connectors Directory | `claude_directory` | Documentation: `https://nutraplanner.com/canadian-nutrient-file/connector?utm_source=claude_directory&utm_medium=listing&utm_campaign=recipe_analyzer` | Published untagged 2026-12-07; edit after #900 deploys (an edit is reviewed while the live listing stays up) |
+| ChatGPT app | `chatgpt_directory` | `chatgpt/plugin.json` website | In review 2026-12-07; tag in the next version |
+| Claude plugin bundle | `claude_directory` | `.claude-plugin/plugin.json` homepage, documentationUrl | Publish requested 2026-12-07; tag in the next version |
+| Official MCP Registry | `mcp_registry` | `server.json` websiteUrl | Next registry version |
+| GitHub README (this repo) | `github` | Every nutraplanner.com page link | Done (4b1b085) |
+| Glama | `glama` | Website field | When claimed |
+| Docker MCP Catalog | `docker_mcp_catalog` | Entry's homepage | Next PR to docker/mcp-registry |
+| Gemini CLI extensions | `gemini_extensions` | — (the manifest has no website field) | n/a |
+
+The connector's own answers are tagged by the server, not here: `utm_source` is `claude_connector`, `chatgpt_app` or
+`cnf_connector` (any other client), with `utm_medium=ai_answer`, `utm_campaign=recipe_analyzer` and the tool as
+`utm_content`.
