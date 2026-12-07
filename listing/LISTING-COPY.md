@@ -115,7 +115,7 @@ CONTRIBUTING.md at the time of the PR; the account that opens the PR must have s
 
 Every link from a listing to a nutraplanner.com page carries tags naming the listing, so the site's analytics can
 say where a visit came from. That matters most when the click comes from a desktop or mobile app, which sends no
-referrer. The site counts only the values listed in `src/lib/attribution/ownLinkTags.ts` (NutraPlanner PR #900) and
+referrer. The site counts only the values listed in `src/lib/attribution/ownLinkTags.ts` (NutraPlanner PR #900, live 2026-12-07) and
 drops any other tag. Add a new listing's source there first.
 
 Pattern: `?utm_source=<source>&utm_medium=listing&utm_campaign=recipe_analyzer`. Tag only links to pages, never the MCP
@@ -123,7 +123,7 @@ server URL, the privacy policy, the terms or the contact address.
 
 | Listing | `utm_source` | Link to tag | Status |
 |---|---|---|---|
-| Claude Connectors Directory | `claude_directory` | Documentation: `https://nutraplanner.com/canadian-nutrient-file/connector?utm_source=claude_directory&utm_medium=listing&utm_campaign=recipe_analyzer` | Published untagged 2026-12-07; edit after #900 deploys (an edit is reviewed while the live listing stays up) |
+| Claude Connectors Directory | `claude_directory` | Documentation: `https://nutraplanner.com/canadian-nutrient-file/connector?utm_source=claude_directory&utm_medium=listing&utm_campaign=recipe_analyzer` | Tagged edit submitted 2026-12-07 after #900 went live; in Anthropic's review, untagged listing stays live meanwhile |
 | ChatGPT app | `chatgpt_directory` | `chatgpt/plugin.json` website | In review 2026-12-07; tag in the next version |
 | Claude plugin bundle | `claude_directory` | `.claude-plugin/plugin.json` homepage, documentationUrl | Publish requested 2026-12-07; tag in the next version |
 | Official MCP Registry | `mcp_registry` | `server.json` websiteUrl | Next registry version |
