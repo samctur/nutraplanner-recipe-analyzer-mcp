@@ -54,6 +54,7 @@ demandez la valeur nutritive par portion, ou cherchez un aliment du FCÉN par so
 | `compare_cnf_editions` | Compare un aliment dans le FCÉN 2015 et le FCÉN 2026. |
 | `compute_cnf_recipe` | Totaux et valeurs par portion d'ingrédients donnés par code du FCÉN, en grammes ou en mesures ménagères. |
 
+- Guide d'installation : [nutraplanner.com/fr/outils/connecteur-fcen](https://nutraplanner.com/fr/outils/connecteur-fcen?utm_source=github&utm_medium=listing&utm_campaign=recipe_analyzer)
 - Le même calcul sur le Web : le [calculateur nutritionnel de recette](https://nutraplanner.com/fr/outils/calculateur-nutritionnel-recette?utm_source=github&utm_medium=listing&utm_campaign=recipe_analyzer) de NutraPlanner.
 - Confidentialité : aucun compte, aucun témoin, aucune connexion. Nous ne journalisons ni ne conservons ce que vous
   envoyez. Pour appliquer les limites quotidiennes, `analyze_recipe_text` garde environ une journée un compte
