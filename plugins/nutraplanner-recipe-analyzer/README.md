@@ -8,18 +8,12 @@ sign-in.
 
 The plugin contains two things:
 
-- `.mcp.json`: the server's address. Claude Code and claude.ai call it over HTTPS.
-- `skills/recipe-nutrition/SKILL.md`: when to use each tool, and how to report results with their source.
+- The server's address. Claude calls it over HTTPS.
+- A skill, `recipe-nutrition`: when to use each tool, and how to report results with their source.
 
-## Install
+## Getting it
 
-In Claude Code (2.1.275 or later):
-
-```
-/plugin install nutraplanner-recipe-analyzer --marketplace samctur/nutraplanner-recipe-analyzer-mcp
-```
-
-Once the plugin is listed in Anthropic's directory, add it from claude.ai instead.
+Add it from Claude's plugin directory. The setup guide covers the other apps: https://nutraplanner.com/canadian-nutrient-file/connector
 
 ## What it sends, and to whom
 
